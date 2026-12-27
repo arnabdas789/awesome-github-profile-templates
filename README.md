@@ -1,17 +1,25 @@
 <div align="center">
 
-![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
+# ⚡ Awesome Github Profile Templates
+### Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault
 
-# ✨ Awesome GitHub Profile Suite (Templates + Live Builder + Badges)
-
-**A multi-tool open-source powerhouse to upgrade your GitHub Profile in seconds!**
-
-⭐ **If you find these templates or tools useful, please give this repository a Star!** ⭐
+<p>
+  <a href="https://arnabdas789.github.io/awesome-github-profile-templates/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
 </div>
 
-### 🚀 What's Inside This Multi-Suite?
-1. **🎨 Ready-to-Use Profile Templates** (`/templates`) — Cyberpunk Dark, Minimalist Pro, Termux Mobile Dev, AI/Python Engineer
-2. **⚡ Live Custom README Generator** (`index.html`) — Type your GitHub username & generate instant Markdown
-3. **🏷️ Badge & Widget Vault** (`index.html`) — 1-click copy animated headers, skill icons, and stats cards
-4. **🤝 Open-Source Contributions** — Fork, add your own `.md` template in `/templates`, and open a PR!
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/awesome-github-profile-templates/](https://arnabdas789.github.io/awesome-github-profile-templates/)
+- **Source Code:** [https://github.com/arnabdas789/awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
