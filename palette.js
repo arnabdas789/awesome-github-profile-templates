@@ -1,0 +1,12 @@
+(function(){
+  if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+  const apps=[{n:"🌐 Master Ecosystem Hub",u:"https://arnabdas789.github.io/arnabx-ecosystem-hub/"},{n:"🚀 Nexus OS (12-in-1)",u:"https://arnabdas789.github.io/arnabx-nexus/"},{n:"☁️ Cloud Studio",u:"https://arnabdas789.github.io/arnabx-cloud-studio/"},{n:"✨ GitHub Profile Suite",u:"https://arnabdas789.github.io/awesome-github-profile-templates/"},{n:"🤖 AI & Data Studio",u:"https://arnabdas789.github.io/arnabx-ai-studio/"},{n:"🛡️ Cyber Vault",u:"https://arnabdas789.github.io/arnabx-cyber-vault/"},{n:"🎨 UI Design Kit",u:"https://arnabdas789.github.io/arnabx-ui-kit/"},{n:"📡 Webhook & Network Lab",u:"https://arnabdas789.github.io/arnabx-webhook-lab/"},{n:"🗄️ Data Forge SQL",u:"https://arnabdas789.github.io/arnabx-data-forge/"},{n:"⚙️ DevOps Cockpit",u:"https://arnabdas789.github.io/arnabx-devops-cockpit/"},{n:"🛰️ Sentinel SRE Status",u:"https://arnabdas789.github.io/arnabx-sentinel/"},{n:"📘 Official Docs",u:"https://arnabdas789.github.io/arnabx-docs/"},{n:"📓 Daily DevLog",u:"https://arnabdas789.github.io/arnabx-devlog/"},{n:"🏗️ Arch System Design Lab",u:"https://arnabdas789.github.io/arnabx-arch-lab/"},{n:"🔍 Parser & Regex Lab",u:"https://arnabdas789.github.io/arnabx-parser-lab/"}];
+  const btn=document.createElement('button');
+  btn.textContent='⌘ Switch App';
+  btn.style.cssText='position:fixed;bottom:16px;right:16px;z-index:9999;background:#0284c7;color:#fff;border:1px solid #38bdf8;padding:8px 14px;border-radius:99px;font-weight:700;font-size:12px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,0.5)';
+  const box=document.createElement('div');
+  box.style.cssText='display:none;position:fixed;bottom:60px;right:16px;z-index:9999;background:#0f172a;border:1px solid #38bdf8;border-radius:12px;padding:10px;width:250px;max-height:320px;overflow-y:auto;box-shadow:0 10px 25px rgba(0,0,0,0.7)';
+  box.innerHTML='<div style="font-size:11px;color:#94a3b8;margin-bottom:6px;font-weight:700">⚡ ARNABX ECOSYSTEM SWITCHER</div>'+apps.map(a=>`<a href="${a.u}" style="display:block;padding:6px 8px;color:#f8fafc;text-decoration:none;font-size:12px;border-radius:6px" onmouseover="this.style.background='#1e293b'" onmouseout="this.style.background='transparent'">${a.n}</a>`).join('');
+  btn.onclick=()=>box.style.display=box.style.display==='none'?'block':'none';
+  document.body.appendChild(box);document.body.appendChild(btn);
+})();
